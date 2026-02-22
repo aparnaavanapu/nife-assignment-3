@@ -16,6 +16,21 @@ const courses=[
         id:3,
         name:"express",
         image:"https://images.unsplash.com/photo-1516116216624-53e697fedbea?w=400&h=300&fit=crop"
+    },
+    {
+        id:4,
+        name:"MongoDB",
+        image:"https://images.unsplash.com/photo-1544383835-bda2bc66a55d?w=400&h=300&fit=crop"
+    },
+    {
+        id:5,
+        name:"Python",
+        image:"https://images.unsplash.com/photo-1526379095098-d400fd0bf935?w=400&h=300&fit=crop"
+    },
+    {
+        id:6,
+        name:"JavaScript",
+        image:"https://images.unsplash.com/photo-1579468118864-1b9ea3c0db4a?w=400&h=300&fit=crop"
     }
 ]
         
